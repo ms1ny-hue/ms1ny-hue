@@ -1,16 +1,21 @@
-## Hi there 👋
+# Michael Stanat
 
-<!--
-**ms1ny-hue/ms1ny-hue** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Payments, Stablecoins and AI in Finance**
 
-Here are some ideas to get you started:
+I build and commercialize financial-services and payments products, with a focus on stablecoins, treasury infrastructure, cross-border payments and agentic AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Stripe Stablecoins Community Builder
+- MS in FinTech & AI, NYU Stern
+- 14 years in financial services and payments
+
+## What I'm building
+
+- **Treasuraly** — treasury infrastructure
+- **x402 AI agent** — agent-native payments
+- **Stripe stablecoin** — stablecoin orchestration
+- **Merchant revenue optimizer** — AI liquidity and revenue forecasting
+
+## Elsewhere
+
+- LinkedIn: https://www.linkedin.com/in/michaelstanat
+- F6S: https://www.f6s.com/michael-stanat
