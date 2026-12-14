@@ -1,14 +1,18 @@
 # Michael Stanat
 
-**Payments, Stablecoins and AI in Finance**
+**Product growth, partnerships and applied AI**
 
-Website: https://agenticfinancehq.com
-
-I build and commercialize financial-services and payments products, with a focus on stablecoins, treasury infrastructure, cross-border payments and agentic AI.
+I’m the founder of [Agentic Finance HQ](https://agenticfinancehq.com/about). I build and test tools that help founders find growth opportunities and help finance teams sort out payment exceptions.
 
 - Stripe Stablecoins Community Builder
 - MS in FinTech & AI, NYU Stern
 - 17+ years in financial services and payments
+
+## Try two open-source projects
+
+- [Ask Your Business (Stripe + Neo4j)](https://github.com/ms1ny-hue/stripe-neo4j-ask-your-business): find customers to win back and products to sell together, using sample data or a Stripe sandbox.
+- [Payment Reconciliation (Stripe + MongoDB)](https://github.com/ms1ny-hue/stripe-mongodb-payment-workflows): match sample payments to orders and see why exceptions need review.
+- [Browse both demos and download the code](https://agenticfinancehq.com/resources#open-source-demos).
 
 ## What I'm building
 
