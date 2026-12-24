@@ -6,6 +6,8 @@ I build applied AI and software products across industries, from agent integrati
 
 [Agentic Finance HQ](https://agenticfinancehq.com/) · [Build Studio](https://agenticfinancehq.com/resources/build-studio) · [Agent Skills and MCP](https://agenticfinancehq.com/resources/agent-skills) · [Developer guides](https://agenticfinancehq.com/resources/build-notes) · [AFHQ YouTube](https://www.youtube.com/@agenticfinancehq)
 
+[Implementation templates: seven practical resources](https://ms1ny-hue.github.io/afhq-implementation-templates/) · [Public MCP collection on Postman](https://www.postman.com/michael-stanat-7829181/agentic-finance-hq-public-developer-apis/collection/d7j9tcy/agentic-finance-hq-public-mcp-api) · [Official MCP Registry](https://registry.modelcontextprotocol.io/?q=io.github.ms1ny-hue%2Fafhq-agent-skills)
+
 ## Open-source builds you can try
 
 | Project | What it does | Try it |
