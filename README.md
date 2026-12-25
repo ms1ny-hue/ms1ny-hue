@@ -6,7 +6,7 @@ I build applied AI and software products across industries, from agent integrati
 
 [Agentic Finance HQ](https://agenticfinancehq.com/) · [Build Studio](https://agenticfinancehq.com/resources/build-studio) · [Agent Skills and MCP](https://agenticfinancehq.com/resources/agent-skills) · [Developer guides](https://agenticfinancehq.com/resources/build-notes) · [AFHQ YouTube](https://www.youtube.com/@agenticfinancehq)
 
-[Implementation templates: seven practical resources](https://ms1ny-hue.github.io/afhq-implementation-templates/) · [Public MCP collection on Postman](https://www.postman.com/michael-stanat-7829181/agentic-finance-hq-public-developer-apis/collection/d7j9tcy/agentic-finance-hq-public-mcp-api) · [Official MCP Registry](https://registry.modelcontextprotocol.io/?q=io.github.ms1ny-hue%2Fafhq-agent-skills)
+[Implementation templates: seven practical resources](https://ms1ny-hue.github.io/afhq-implementation-templates/) · [Public MCP collection on Postman](https://www.postman.com/michael-stanat-7829181/agentic-finance-hq-public-developer-apis/collection/d7j9tcy/agentic-finance-hq-public-mcp-api) · [Official MCP Registry](https://registry.modelcontextprotocol.io/?q=io.github.ms1ny-hue%2Fafhq-agent-skills) · [MCPServers directory](https://mcpservers.org/servers/agenticfinancehq-com-resources-agent-skills)
 
 ## Open-source builds you can try
 
@@ -19,7 +19,7 @@ I build applied AI and software products across industries, from agent integrati
 | [Auth0 + Stripe](https://github.com/ms1ny-hue/auth0-stripe-delegated-purchase) | Bind an approved purchase to a scoped identity, exact quote, and one redemption. | [Demo](https://ms1ny-hue.github.io/auth0-stripe-delegated-purchase/) · [Use template](https://github.com/ms1ny-hue/auth0-stripe-delegated-purchase/generate) |
 | [Stripe + Neo4j](https://github.com/ms1ny-hue/stripe-neo4j-ask-your-business) | Explore relationships between customers, products and orders with a graph database. | [Project page](https://agenticfinancehq.com/work/stripe-neo4j-ask-your-business) |
 | [Stripe + MongoDB](https://github.com/ms1ny-hue/stripe-mongodb-payment-workflows) | Match orders and payments, surface exceptions, and inspect the application logic. | [Project page](https://agenticfinancehq.com/work/payment-reconciliation) |
-| [AFHQ MCP + Postman](https://github.com/ms1ny-hue/afhq-mcp-postman) | Explore six read-only public MCP tools for software skills and runnable project starters. | [Import collection](https://github.com/ms1ny-hue/afhq-mcp-postman/blob/main/afhq-public-mcp.postman_collection.json) |
+| [AFHQ MCP + Postman](https://github.com/ms1ny-hue/afhq-mcp-postman) | Explore eight read-only public MCP tools for developer skills, runnable project starters and numeric scenario calculators. | [Import collection](https://github.com/ms1ny-hue/afhq-mcp-postman/blob/main/afhq-public-mcp.postman_collection.json) |
 
 The independent reference projects use sample records or sandbox integrations. Browser demos are simulations, not live payment services.
 
